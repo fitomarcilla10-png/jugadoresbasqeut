@@ -1,0 +1,222 @@
+{
+  "points": [
+    {
+      "n": 1,
+      "type": "T2",
+      "zone": "Esquina izquierda",
+      "label": "Corto izquierdo"
+    },
+    {
+      "n": 2,
+      "type": "T2",
+      "zone": "45° izquierdo",
+      "label": "45° izquierdo"
+    },
+    {
+      "n": 3,
+      "type": "T2",
+      "zone": "Frontal",
+      "label": "Frontal"
+    },
+    {
+      "n": 4,
+      "type": "T2",
+      "zone": "45° derecho",
+      "label": "45° derecho"
+    },
+    {
+      "n": 5,
+      "type": "T2",
+      "zone": "Esquina derecha",
+      "label": "Corto derecho"
+    },
+    {
+      "n": 6,
+      "type": "T3",
+      "zone": "Esquina izquierda",
+      "label": "Triple esquina izquierda"
+    },
+    {
+      "n": 7,
+      "type": "T3",
+      "zone": "45° izquierdo",
+      "label": "Triple 45° izquierdo"
+    },
+    {
+      "n": 8,
+      "type": "T3",
+      "zone": "Frontal",
+      "label": "Triple frontal"
+    },
+    {
+      "n": 9,
+      "type": "T3",
+      "zone": "45° derecho",
+      "label": "Triple 45° derecho"
+    },
+    {
+      "n": 10,
+      "type": "T3",
+      "zone": "Esquina derecha",
+      "label": "Triple esquina derecha"
+    },
+    {
+      "n": 11,
+      "type": "TL",
+      "zone": "Libre",
+      "label": "Tiros libres"
+    }
+  ],
+  "presets": [
+    {
+      "id": "F-U11-21-v1",
+      "name": "U11 · 21 intentos integrados a práctica",
+      "profile": "Formación U11",
+      "targets": [
+        0,
+        5,
+        5,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      "minutes": "15–20",
+      "level": "formacion",
+      "note": "Solo integrado a práctica o en sustitución acordada: no es una sesión extra. Tres posiciones cercanas y libres adaptados; anotar distancia real. Sin triples. Si no llega fluido, acercar.",
+      "goal": "Coordinar el tiro cercano sin forzar distancia.",
+      "execution": "En puntos activos: desde posición estable y cómoda, tiro equilibrado sin salto forzado. En libres, adaptar aro y distancia con el entrenador.",
+      "cue": "Equilibrio al terminar; acercar si pierde fluidez.",
+      "progression": "Primero repetir el gesto cómodo. Otro día, agregar una recepción simple sin subir volumen."
+    },
+    {
+      "id": "F-U13-25-v1",
+      "name": "U13 · 25 intentos de control",
+      "profile": "Formación U13",
+      "targets": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10
+      ],
+      "minutes": "20–25",
+      "level": "formacion",
+      "note": "Cinco posiciones de doble a distancia cómoda y libres. Sin triple obligatorio. Integrar a la carga del club; no hacer para compensar faltas.",
+      "goal": "Unir recepción, equilibrio y finalización.",
+      "execution": "Autopase corto o pase suave de un compañero, recepción y tiro sin oposición. Elegir una forma de parada y repetirla.",
+      "cue": "Llegar equilibrado antes de soltar.",
+      "progression": "Mantener distancia hasta repetir con control. Cambiar solo recepción o distancia, no todo junto."
+    },
+    {
+      "id": "J-P30-v1",
+      "name": "Juvenil · Técnica 30",
+      "profile": "Juvenil avanzado",
+      "targets": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10
+      ],
+      "minutes": "20–25",
+      "level": "juvenil",
+      "note": "Entrada recomendada al formato numerado. Cinco posiciones de doble y diez libres intercalados. La técnica manda sobre el volumen.",
+      "goal": "Estabilizar recepción y tiro de dos puntos.",
+      "execution": "Recepción de pase o autopase desde el mismo lugar, parada elegida y tiro. Mismas condiciones en todos los puntos de una misma sesión.",
+      "cue": "Base lista y finalización sostenida.",
+      "progression": "Si hay control, otra sesión puede usar recepción tras un desplazamiento corto. Identificar el protocolo distinto."
+    },
+    {
+      "id": "J-P40-v1",
+      "name": "Juvenil · Transferencia 40",
+      "profile": "Juvenil avanzado",
+      "targets": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        10
+      ],
+      "minutes": "25–30",
+      "level": "juvenil",
+      "note": "Solo si el entrenador habilita T3 y hay ejecución estable desde la línea correspondiente. Si no, elegir Técnica 30; no forzar ni registrar dobles como triples.",
+      "goal": "Transferir el equilibrio a una recepción en movimiento.",
+      "execution": "Un desplazamiento corto al punto, recepción, parada controlada y tiro. Sin oposición. Repetir el mismo recorrido de entrada; en T3, solo línea habilitada.",
+      "cue": "Frenar el cuerpo sin cortar la continuidad del tiro.",
+      "progression": "Progresar en otra sesión a una señal variable u oposición guiada, con protocolo distinto; no comparar como si fuera el mismo test."
+    },
+    {
+      "id": "M-P60-v1",
+      "name": "Mayores · Control 60",
+      "profile": "Mayores / primera",
+      "targets": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        10
+      ],
+      "minutes": "30–40",
+      "level": "mayores",
+      "note": "Recorrido inicial para mayores con experiencia. Ajustar o sustituir carga del equipo; no es obligatorio ni busca fatiga máxima.",
+      "goal": "Revisar consistencia de recepción y lanzamiento.",
+      "execution": "Recepción a pie firme, de un compañero o autopase; elegir uno y mantenerlo durante el recorrido. Sin oposición. Libres con rutina personal constante.",
+      "cue": "Preparar pies y manos antes de la recepción.",
+      "progression": "Con estabilidad, variar una condición en otra sesión y registrarla aparte; no agregar tiros para subir el porcentaje."
+    },
+    {
+      "id": "M-P125-v1",
+      "name": "Mayores · Referencia 125, opcional",
+      "profile": "Mayores / primera",
+      "targets": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        25
+      ],
+      "minutes": "45–60",
+      "level": "referencia",
+      "note": "Replica únicamente la distribución de volumen de la referencia: 50 dobles + 50 triples + 25 libres. Solo prueba puntual acordada para mayores preparados, no rutina diaria ni suplemento automático en temporada. No completar si baja calidad.",
+      "goal": "Observar un recorrido completo en condiciones repetibles.",
+      "execution": "Recepción a pie firme y tiro sin oposición; mismo pasador o autopase, balón y aro. Registrar las pausas y cualquier cambio de condición.",
+      "cue": "Repetir la preparación, sin perseguir una marca.",
+      "progression": "No repetir a diario. Revisar primero calidad y recuperación; la comparación exige las mismas condiciones."
+    }
+  ]
+}

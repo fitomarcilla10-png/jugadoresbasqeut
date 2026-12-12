@@ -1,0 +1,26 @@
+{
+  "name": "Mi Cancha · Jugadores",
+  "short_name": "Mi Cancha",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f2ec",
+  "theme_color": "#112f37",
+  "lang": "es-AR",
+  "description": "Rutinas y seguimiento de lanzamiento para jugadores.",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

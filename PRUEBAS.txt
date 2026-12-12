@@ -1,0 +1,16 @@
+MI CANCHA · SOLO JUGADORES · ACTUALIZACIÓN PLANILLA DE CANCHA
+
+APROBADO:
+- 3 pruebas automatizadas Streamlit: menú solo jugadores, 6 recursos, enlaces avanzados, ausencia de archivos del entrenador y enlaces privados.
+- Pruebas Node del registro previo: ponderación, validación de fechas/campos, importación sin duplicados, conflictos y CSV seguro.
+- Pruebas Node de planilla: distribución exacta de los seis recorridos y sus series; resumen ponderado; TL separado; sin intentos = sin porcentaje; perfiles de formación compatibles con respaldo JSON y registros avanzados anteriores.
+- Chromium en móvil 390 px: U11/U13 adaptados, U17 y mayores; recorrido guiado y carga por punto; distancia obligatoria y limpiada entre series; actualización de cancha; historial persistente tras recarga; confirmación para 125; sin aro bloquea carga; sin desborde horizontal ni errores JS.
+- Regresión navegador de Formación, avanzado, registro, estadísticas y persistencia.
+- Web instalable: manifiesto válido, service worker activo, recarga offline con datos locales conservados. Prueba en Chromium/localhost. Cada teléfono debe verificar su instalación tras publicar.
+- Streamlit real: acceso directo a porcentajes de mayores, 6 descargas y sin menú del entrenador.
+- PDF: 7 páginas (guía y 6 hojas vacías), revisión visual de guía y hoja de cancha A4 apaisada.
+- Excel: 6 hojas vacías de registro + instrucciones; 318 fórmulas, 18 validaciones y 6 imágenes embebidas. Fórmulas verificadas estructuralmente, NO calculadas aquí: requiere Excel/software compatible.
+
+Paquetes sin sesiones de equipo, credenciales, informes privados ni datos personales de prueba.
+Sin publicación en cuentas del usuario ni URL definitiva. Los servidores de vista previa son temporales.
+Sin nube, cuentas ni sincronización automática. Exportar JSON antes de actualizar o trasladar.
