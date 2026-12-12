@@ -23,7 +23,7 @@ def choice(key, allowed, default):
 def initial_route():
     if not any(key in st.query_params for key in ("programa", "categoria", "etapa", "perfil", "momento", "material", "panel")):
         return ""
-    program = choice("programa", ("formacion", "alto_rendimiento", "planilla"), "formacion")
+    program = choice("programa", ("formacion", "alto_rendimiento", "planilla", "ejercicios", "videos"), "formacion")
     fallback = "Mayores" if st.query_params.get("perfil") == "mayores" else "U17" if program == "alto_rendimiento" else "U11"
     stage = choice("etapa", STAGES, choice("categoria", STAGES, fallback))
     mode = choice("momento", MODES, "temporada")
@@ -84,7 +84,7 @@ else:
     base = st.text_input("URL real de tu app Streamlit", placeholder="Pegá la URL HTTPS publicada")
     stage = st.selectbox("Etapa", STAGES)
     available = ("Formación",) if stage in ("U11", "U13") else ("Alto rendimiento",) if stage == "Mayores" else ("Formación", "Alto rendimiento")
-    program_label = st.selectbox("Programa", available)
+    program_label = st.selectbox("Programa", available + ("Ejercicios por técnica", "Videos", "Planilla de cancha"))
     mode = st.selectbox("Momento", MODES, format_func=str.capitalize)
     equipment = st.selectbox("Material", EQUIPMENT, format_func=lambda value: "Con aro" if value == "con_aro" else "Sin aro / poco material")
     if base:
@@ -93,7 +93,7 @@ else:
         except ValueError as error:
             st.error(str(error))
         else:
-            params = {"programa": "formacion" if program_label == "Formación" else "alto_rendimiento", "etapa": stage, "momento": mode, "material": equipment}
+            params = {"programa": {"Formación": "formacion", "Alto rendimiento": "alto_rendimiento", "Ejercicios por técnica": "ejercicios", "Videos": "videos", "Planilla de cancha": "planilla"}[program_label], "etapa": stage, "momento": mode, "material": equipment}
             url = valid + "?" + urlencode(params)
             st.image(qr_png(url), width=250)
             st.code(url, language=None)

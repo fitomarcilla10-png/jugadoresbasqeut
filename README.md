@@ -10,6 +10,8 @@ App separada del proyecto del entrenador. **Formación + alto rendimiento + regi
 - **Alto rendimiento:** juveniles avanzados U15/U17 y mayores, con 16 fichas técnicas y 8 rutinas de lanzamiento. No significa sumar carga automáticamente.
 - **Mis porcentajes:** series reales, aciertos/intentos, TL/T2/T3 separados, mapa por zona y evolución en condiciones comparables.
 - **Registro:** edición, borrado, respaldo JSON y exportación CSV.
+- **Ejercicios por técnica:** 64 fichas nuevas, ocho por técnica, con buscador, organización con/sin compañero, variantes sin aro, progresiones y selección local de hasta tres opciones.
+- **Videos:** 10 referencias externas con filtros, propósito de observación, advertencias, reproductor a demanda y enlace a la plataforma original. Requieren internet; no se afirma revisión audiovisual completa.
 - **Planilla de cancha:** 11 posiciones numeradas, seis recorridos adaptados, serie guiada o carga tocando un punto, resumen por sesión e impresión de lo registrado.
 - **Recursos:** nueva planilla numerada PDF (guía + seis hojas), Excel con seis pestañas y cálculos, más recursos anteriores. Las dos nuevas descargas están integradas también en el HTML offline.
 - HTML autónomo descargable y versión web instalable opcional.
@@ -27,7 +29,7 @@ U11/U13 usan Formación. La app no los deriva al trabajo avanzado ni al registro
 
 Si reutilizás un repositorio anterior, **borrá sus archivos del entrenador**. Subir nuevos archivos no elimina los viejos. Para separación real se recomienda repositorio nuevo; si los archivos viejos ya estuvieron públicos, borrarlos del último commit no los retira del historial ni de copias ajenas.
 
-El menú de esta versión tiene únicamente **Mi entrenamiento**, **Recursos** y **Compartir / QR**. En Mi entrenamiento se elige etapa, momento y material; luego Formación, Alto rendimiento, Planilla de cancha o Mis porcentajes.
+El menú de esta versión tiene únicamente **Mi entrenamiento**, **Recursos** y **Compartir / QR**. En Mi entrenamiento se elige etapa, momento y material; luego Formación, Ejercicios por técnica, Videos, Alto rendimiento, Planilla de cancha o Mis porcentajes.
 
 Streamlit requiere conexión. La app no está publicada en tu cuenta desde esta sesión; la vista previa de Arena es temporal.
 
@@ -150,3 +152,49 @@ U11/U13 mantienen la sección Formación, sin acceso automático al programa ava
 El Excel es independiente, vacío, con entradas celestes y controles por fila. Duplicar la pestaña para otra sesión; no mezclar fechas ni jugadores. Sus fórmulas no se precalculan aquí: requieren Excel o un programa compatible. Los controles de validación no sustituyen revisar datos pegados. El PDF trae hojas vacías y se imprime en A4 apaisado. Desde la app se puede imprimir el estado de una sesión registrada; permitir la ventana emergente y elegir Imprimir / guardar PDF.
 
 Si actualizás una instalación anterior: exportá JSON antes, mantené el dominio si querés conservar el almacenamiento, cargá los nuevos archivos y recargá con conexión. El service worker usa un caché de versión nueva. La descarga HTML nueva no incorpora tus registros: siguen en el navegador o se trasladan con JSON.
+
+## 10. Biblioteca técnica ampliada y videos
+
+Se añadieron **64 ejercicios diferentes**, además de las fichas anteriores. Ocho por área:
+
+1. Manejo y cambios de ritmo.
+2. Pase y recepción.
+3. Pies, paradas y pivotes.
+4. Tiro y tiros libres.
+5. Tiro tras bote.
+6. Finalizaciones.
+7. Defensa individual.
+8. Rebote y primer pase.
+
+Las 64 están disponibles en U15/U17 y mayores como opciones adaptables, no como tareas obligatorias. U11/U13 muestran una selección más simple. La edad por sí sola no acredita nivel ni tolerancia: supervisión y ajuste individual siempre. El triple de la biblioteca se limita a U15/U17/mayores y exige autorización y ejecución estable desde la línea real.
+
+Cada ficha tiene ejecución, consigna observable, versión fácil, progresión, dosis orientativa, material y variante sin aro. Las fichas propias no son transcripciones ni demostraciones exactas de los videos. La alternativa sin aro es coordinación, no precisión, rebote real ni porcentaje. Los ejercicios con compañero requieren espacio seguro y la cantidad de participantes indicada en su explicación; con trabajo a solas no se simula una lectura defensiva real.
+
+Usar **Ejercicios por técnica** y filtrar técnica, búsqueda o trabajo sin/con compañero. La búsqueda tolera tildes. **Elegir esta ficha** guarda hasta tres opciones en el navegador, bajo una clave independiente del historial de tiro. No equivale a hacer las tres: elegir 1–2 dentro de la carga acordada. Los favoritos no se exportan en el JSON de lanzamiento. Si el navegador bloquea almacenamiento aparece EN MEMORIA. El botón de impresión imprime las fichas visibles (incluye los detalles); usar Ver más si se necesita otra tanda.
+
+La biblioteca anterior en PDF se conserva como recurso previo; la ampliación de 64 fichas está en la app y se puede imprimir desde su sección. No se suman todas las fichas ni sus dosis al entrenamiento habitual o a la planilla de lanzamiento.
+
+**Videos** abre diez referencias con filtros por técnica, búsqueda y selección orientativa por etapa. La edad sugerida es criterio de la app, no certificación del autor. Se consultaron las páginas, descripción y metadatos; no hubo revisión audiovisual completa. El entrenador debe revisar el contenido antes de prescribir. El propósito de observación es una propuesta de la app, no un análisis de cuadros visualizados.
+
+El reproductor se carga únicamente al pulsar Cargar reproductor; al abrir otro, filtrar o volver a las fichas se descarga el anterior. No hay autoplay programado. YouTube usa el dominio de inserción youtube-nocookie.com, sin prometer ausencia de tratamiento de datos al interactuar. Vimeo se carga desde su reproductor oficial. Si el proveedor bloquea inserción, pide consentimiento o no permite reproducir en un HTML local, usar Abrir en YouTube/Vimeo. No se descargaron ni redistribuyeron videos, ni se garantiza disponibilidad futura. Los metadatos, textos y fichas funcionan offline; el video externo necesita internet.
+
+Si una ficha de tiro tras bote no tiene video específico catalogado, Videos relacionados muestra bases generales de tiro con una advertencia expresa: no son una demostración exacta de esa variante. Las consignas defensivas y adaptaciones de la app prevalecen sobre reglas tácticas distintas que aparezcan en referencias externas.
+
+Datos editables: `assets/biblioteca_tecnica.json`; versión compilada autónoma `assets/biblioteca_tecnica.html`. Cambiar solo el JSON no reconstruye por sí mismo la app HTML ni la PWA: estas distribuciones traen el catálogo embebido. Para este paquete ya están actualizadas. Sin alterar el registro `cancha-shooting-v1` ni agregar archivos del entrenador. Nuevo caché PWA `mi-cancha-jugadores-biblioteca-v3`.
+
+### Referencias audiovisuales consultadas
+
+| Referencia | Autor/canal | Duración | Página original |
+|---|---|---|---|
+| Tiro elemental | jgbasket | 02:15 | https://www.youtube.com/watch?v=Eha46q75YEc |
+| Tiro y trabajo de pies | coachwarrior | 01:48 | https://www.youtube.com/watch?v=e9AbF6kBW1o |
+| Dos balones, bote y palmeos | jgbasket | 00:12 | https://www.youtube.com/watch?v=c3DJGrhVuMY |
+| Escuela de jugones, Reto Pelochi | jgbasket | 03:30 | https://www.youtube.com/watch?v=dCtFyS3-bzs |
+| Minibasket, bote, finalizaciones y pases | jgbasket | 03:51 | https://www.youtube.com/watch?v=miDpti4IuLY |
+| 1x1 con defensa pedagógica | jgbasket | 01:44 | https://www.youtube.com/watch?v=W5eb5q2VRAM |
+| Juego de pies, pivote defensivo | jgbasket | 00:17 | https://www.youtube.com/watch?v=Hw8uy1eqMb8 |
+| Reacción y desplazamiento defensivo | Ejercicios Baloncesto | 01:49 | https://www.youtube.com/watch?v=KBhcdp_3un8 |
+| Circuito de fundamentos | JGBASKET | 07:24 | https://vimeo.com/6369448 |
+| Cuatro esquinas, pase, rebote y finalización | jgbasket | 00:20 | https://www.youtube.com/watch?v=w5pi0yPbemo |
+
+Las referencias no suponen vínculo, licencia de redistribución ni aval de sus autores a esta app. No copiar automáticamente su carga, materiales o técnicas sin adecuación.

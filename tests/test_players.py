@@ -16,7 +16,7 @@ class PlayerAppTests(unittest.TestCase):
         app.radio[0].set_value('Compartir / QR').run()
         self.assertEqual(len(app.exception), 0)
         self.assertEqual(app.selectbox[0].value, 'U11')
-        self.assertEqual(app.selectbox[1].options, ['Formación'])
+        self.assertEqual(app.selectbox[1].options, ['Formación', 'Ejercicios por técnica', 'Videos', 'Planilla de cancha'])
 
     def test_advanced_link(self):
         app = AppTest.from_file(str(ROOT/'app.py'))

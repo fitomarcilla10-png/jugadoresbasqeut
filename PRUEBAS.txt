@@ -14,3 +14,17 @@ APROBADO:
 Paquetes sin sesiones de equipo, credenciales, informes privados ni datos personales de prueba.
 Sin publicación en cuentas del usuario ni URL definitiva. Los servidores de vista previa son temporales.
 Sin nube, cuentas ni sincronización automática. Exportar JSON antes de actualizar o trasladar.
+
+ACTUALIZACIÓN BIBLIOTECA TÉCNICA Y VIDEOS:
+- 64 fichas nuevas y únicas, ocho por técnica; contenido propio estructurado con variantes y condiciones de seguridad.
+- 10 referencias audiovisuales: páginas y metadatos consultados, no revisión audiovisual completa.
+- Pruebas catálogo: IDs/títulos únicos, ocho áreas, ocho por área, datos de fichas y videos completos, etapas adaptadas, enlaces a dominios de referencia y catálogo embebido offline.
+- Navegador móvil: filtros por etapa/técnica/organización, búsqueda sin tildes, variante sin aro, paginación y selección de hasta tres guardada tras recargar.
+- Videos: filtros, carga solo a demanda, un iframe activo y descarga del reproductor al volver a fichas; referencias generales advertidas cuando no hay demostración específica. Prueba de inserción con respuesta externa simulada, NO validación audiovisual ni garantía de reproducción del proveedor.
+- Guardar tiro avanzado → abrir biblioteca/videos → volver a porcentajes: mismo resultado conservado.
+- Navegador con almacenamiento bloqueado: selección EN MEMORIA, sin fallo de la app.
+- Revisión visual móvil y escritorio, sin errores JS ni desborde horizontal.
+- Se mantienen las pruebas de formación, avanzado, planilla, Excel/PDF y empaquetado sin datos personales.
+
+- PWA: biblioteca y selección local verificadas tras recarga sin conexión; catálogo de videos visible offline sin reproductor. Los videos sí necesitan conexión.
+- Streamlit real: enlaces directos a Videos U17 y Ejercicios U13 sin aro aprobados.
