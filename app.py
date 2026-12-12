@@ -75,10 +75,10 @@ elif page == "Recursos":
     st.title("Recursos para jugadores")
     st.download_button("Descargar app completa para usar sin internet (HTML)", (ROOT / "assets/jugadores.html").read_bytes(), file_name="Mi_Cancha_Solo_Jugadores.html", mime="text/html")
     labels = {
-        "Planilla_de_cancha_y_rutinas.pdf": "Nueva planilla numerada + rutinas por etapa · PDF",
-        "Planilla_de_cancha_registro.xlsx": "Nueva planilla numerada con cálculos · Excel",
-        "Lanzamiento_y_seguimiento.xlsx": "Planilla de lanzamiento y porcentajes · Excel",
-        "Guia_lanzamiento_y_registro.pdf": "Guía para registrar y respaldar lanzamientos · PDF",
+        "Planilla_de_cancha_y_rutinas.pdf": "Rutina en tabla y cancha de referencia · PDF",
+        "Planilla_de_cancha_registro.xlsx": "Rutina en tabla sin metros · Excel",
+        "Lanzamiento_y_seguimiento.xlsx": "Registro por series anterior · Excel",
+        "Guia_lanzamiento_y_registro.pdf": "Guía de registro anterior · PDF",
         "Biblioteca_individual.pdf": "Biblioteca individual por categoría · PDF",
     }
     for file, label in labels.items():

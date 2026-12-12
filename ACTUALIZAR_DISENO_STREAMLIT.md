@@ -1,4 +1,4 @@
-# Actualizar la apariencia de tu app de jugadores
+# Actualizar tu app: rutina en tabla y cancha de referencia
 
 App existente: https://jugadoresbasqeutlaescuelita.streamlit.app/
 
@@ -12,7 +12,7 @@ App existente: https://jugadoresbasqeutlaescuelita.streamlit.app/
 
 ## Reemplazar los archivos en el mismo repositorio
 
-1. Descargá y **descomprimí** `Mi_Cancha_Jugadores_Streamlit_Visual_Mejorada.zip`.
+1. Descargá y **descomprimí** `Mi_Cancha_Jugadores_Streamlit_Tabla.zip`.
 2. Abrí el repositorio que ya está conectado a esta app de Streamlit. No crees una app nueva ni cambies la dirección publicada.
 3. Subí los archivos descomprimidos a la misma carpeta que usás como raíz del proyecto, reemplazando los anteriores. **No subas el ZIP como único archivo.** No dejes otra carpeta extra entre la raíz y `app.py` si antes estaba en la raíz.
 4. Comprobá especialmente estos archivos:
@@ -26,6 +26,12 @@ App existente: https://jugadoresbasqeutlaescuelita.streamlit.app/
 
 ## Cómo reconocer la nueva versión
 
+- Planilla de cancha: tabla con P., Zona, Plan, I, C y %; sin metros.
+- Tocá un número de la cancha para ir a su fila.
+- Un solo botón Guardar tabla; borradores locales pendientes claramente identificados.
+- No es necesario cargar cada serie con un formulario.
+
+
 - Encabezado: **Una práctica. Una mejora.**
 - Menú superior: Mi entrenamiento / Recursos / Compartir - QR.
 - Sin barra lateral ocupando ancho.
@@ -36,11 +42,11 @@ App existente: https://jugadoresbasqeutlaescuelita.streamlit.app/
 
 ## Registros y pruebas después del cambio
 
-Se mantienen las claves de almacenamiento y el formato JSON del registro anterior. La actualización no agrega cuentas, nube ni sincronización. Mantener el mismo dominio/navegador ayuda a conservar el historial, pero no reemplaza el respaldo: el navegador puede borrar o bloquear almacenamiento.
+Se mantiene la clave del historial y se leen respaldos JSON v1 y v2. Los nuevos respaldos son v2 y requieren esta versión para restaurarse. Las sesiones antiguas se conservan, solo lectura en la tabla y editables como series en el historial. Los registros nuevos sin medida no inventan metros. La actualización no agrega cuentas, nube ni sincronización. Mantener el mismo dominio/navegador ayuda a conservar el historial, pero no reemplaza el respaldo: el navegador puede borrar o bloquear almacenamiento.
 
 1. Comprobá tus registros en el navegador habitual. Si faltan, importá tu JSON desde el registro.
-2. Probá la vista en computadora y teléfono: etapa, material, ejercicios, videos, planilla, guardar una serie y exportar JSON.
+2. Probá la vista en computadora y teléfono: etapa, material, ejercicios, videos, planilla, completar I y C en la tabla, Guardar tabla y exportar JSON.
 3. Una ventana privada sirve para comprobar el diseño y acceso público, **no** para comprobar el historial de tu navegador normal.
 4. Nunca subas tu JSON personal ni un Excel completado al repositorio público.
 
-La carpeta `docs/` actualiza también la distribución instalable opcional. Streamlit sigue necesitando internet; las fichas del HTML descargado funcionan offline y los videos externos requieren conexión. Para esta actualización visual no necesitás cambiar de plataforma.
+La carpeta `docs/` actualiza también la distribución instalable opcional (`Mi_Cancha_Jugadores_Web_Instalable_Tabla.zip`). Streamlit sigue necesitando internet; las fichas del HTML descargado funcionan offline y los videos externos requieren conexión. Para esta actualización no necesitás cambiar de plataforma. Los ZIP anteriores de la versión visual quedan desactualizados: usar los dos ZIP con sufijo `_Tabla`.

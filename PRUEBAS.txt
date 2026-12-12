@@ -1,39 +1,25 @@
-MI CANCHA · SOLO JUGADORES · ACTUALIZACIÓN PLANILLA DE CANCHA
+MI CANCHA · SOLO JUGADORES · RUTINA EN TABLA
 
-APROBADO:
-- 3 pruebas automatizadas Streamlit: menú solo jugadores, 6 recursos, enlaces avanzados, ausencia de archivos del entrenador y enlaces privados.
-- Pruebas Node del registro previo: ponderación, validación de fechas/campos, importación sin duplicados, conflictos y CSV seguro.
-- Pruebas Node de planilla: distribución exacta de los seis recorridos y sus series; resumen ponderado; TL separado; sin intentos = sin porcentaje; perfiles de formación compatibles con respaldo JSON y registros avanzados anteriores.
-- Chromium en móvil 390 px: U11/U13 adaptados, U17 y mayores; recorrido guiado y carga por punto; distancia obligatoria y limpiada entre series; actualización de cancha; historial persistente tras recarga; confirmación para 125; sin aro bloquea carga; sin desborde horizontal ni errores JS.
-- Regresión navegador de Formación, avanzado, registro, estadísticas y persistencia.
-- Web instalable: manifiesto válido, service worker activo, recarga offline con datos locales conservados. Prueba en Chromium/localhost. Cada teléfono debe verificar su instalación tras publicar.
-- Streamlit real: acceso directo a porcentajes de mayores, 6 descargas y sin menú del entrenador.
-- PDF: 7 páginas (guía y 6 hojas vacías), revisión visual de guía y hoja de cancha A4 apaisada.
-- Excel: 6 hojas vacías de registro + instrucciones; 318 fórmulas, 18 validaciones y 6 imágenes embebidas. Fórmulas verificadas estructuralmente, NO calculadas aquí: requiere Excel/software compatible.
+VERIFICADO EN ESTA ACTUALIZACIÓN:
+- Python unittest: 6 pruebas aprobadas (menú Streamlit, recursos, contenido público, biblioteca y distribución PWA).
+- Node: validación del registro, fechas, porcentajes ponderados, respaldo/importación, conflictos y neutralización CSV.
+- Node: distribución exacta de seis recorridos, resumen ponderado, libres separados y dibujo/tabla sin metros.
+- Node formato v2: distance=null, no cero inventado; lectura de JSON v1 sin alterar valores; v2 y comparación separada.
+- Chromium tabla: campos vacíos iniciales, borrador después de recargar, guardar lote, editar sin duplicación, rechazo atómico de fila inválida, C=0, porcentaje ponderado y foco desde cancha.
+- Chromium tabla: edades, material sin aro, confirmación de Referencia125, ancho móvil/escritorio sin desborde.
+- Chromium historial: JSON v1 preservado, sesión anterior solo lectura en tabla, Nueva tabla no sobrescribe series antiguas, borrador entre secciones, conflicto de otra pestaña bloqueado, relectura y borrado de fila con confirmación.
+- Chromium almacenamiento bloqueado: guardado temporal con aviso EN MEMORIA.
+- Regresión de formación, avanzado, biblioteca de 64 ejercicios y catálogo de 10 videos.
+- Streamlit local real: entrada directa, guardar tabla, impresión con cancha sin metros, menú sin sidebar, seis descargas, móvil/escritorio y navegación sincronizada.
+- PWA local: service worker y manifiesto, recarga offline, borrador recuperado, guardado v2 offline y resultado conservado tras recargar.
+- PDF: siete páginas, extracción y revisión visual de guía y hoja U11 sin columna de metros.
+- Excel: LEEME y seis tablas vacías, columnas sin metros, cancha embebida en cada hoja, fórmulas y validaciones revisadas estructuralmente. NO se calcularon las fórmulas aquí: requiere Excel/software compatible y recálculo.
 
-Paquetes sin sesiones de equipo, credenciales, informes privados ni datos personales de prueba.
-No se modificó la publicación existente del usuario. URL compartida posteriormente: https://jugadoresbasqeutlaescuelita.streamlit.app/ . Los servidores de vista previa son temporales.
-Sin nube, cuentas ni sincronización automática. Exportar JSON antes de actualizar o trasladar.
-
-ACTUALIZACIÓN BIBLIOTECA TÉCNICA Y VIDEOS:
-- 64 fichas nuevas y únicas, ocho por técnica; contenido propio estructurado con variantes y condiciones de seguridad.
-- 10 referencias audiovisuales: páginas y metadatos consultados, no revisión audiovisual completa.
-- Pruebas catálogo: IDs/títulos únicos, ocho áreas, ocho por área, datos de fichas y videos completos, etapas adaptadas, enlaces a dominios de referencia y catálogo embebido offline.
-- Navegador móvil: filtros por etapa/técnica/organización, búsqueda sin tildes, variante sin aro, paginación y selección de hasta tres guardada tras recargar.
-- Videos: filtros, carga solo a demanda, un iframe activo y descarga del reproductor al volver a fichas; referencias generales advertidas cuando no hay demostración específica. Prueba de inserción con respuesta externa simulada, NO validación audiovisual ni garantía de reproducción del proveedor.
-- Guardar tiro avanzado → abrir biblioteca/videos → volver a porcentajes: mismo resultado conservado.
-- Navegador con almacenamiento bloqueado: selección EN MEMORIA, sin fallo de la app.
-- Revisión visual móvil y escritorio, sin errores JS ni desborde horizontal.
-- Se mantienen las pruebas de formación, avanzado, planilla, Excel/PDF y empaquetado sin datos personales.
-
-- PWA: biblioteca y selección local verificadas tras recarga sin conexión; catálogo de videos visible offline sin reproductor. Los videos sí necesitan conexión.
-- Streamlit real: enlaces directos a Videos U17 y Ejercicios U13 sin aro aprobados.
-
-ACTUALIZACIÓN VISUAL STREAMLIT:
-- Inspección de la publicación compartida por el usuario en navegador real: barra lateral y cabeceras de módulos repetidas. No se cambió esa publicación.
-- Nueva distribución local sin sidebar; menú principal horizontal y navegación de seis tarjetas con íconos.
-- Streamlit escritorio 1440 px: iframe ancho superior a 1250 px; cabecera interior oculta, navegación funcional, 6 descargas y URL real precargada para compartir.
-- Streamlit móvil 390 px en contexto nuevo: selectores y navegación visibles, sin desborde de página ni de iframes.
-- Biblioteca: sincronización de pestañas interiores/exteriores sin recargar datos; selección se despliega al guardar o mostrar advertencias.
-- Pruebas previas de formación, avanzado, planilla, cálculos, persistencia, PWA/offline y catálogos conservadas.
-- Capturas reales de Streamlit local incluidas como vista previa fuera del paquete. Sin registros de prueba en el paquete.
+ALCANCE Y LÍMITES:
+- Pruebas de navegador en Chromium; no se garantiza cada navegador/teléfono. Verificar en el dispositivo real después de publicar.
+- Streamlit/PWA probados en servidores locales de vista previa. No se modificó ni validó el despliegue remoto de esta versión.
+- Videos: páginas y metadatos consultados, no revisión audiovisual completa. El ensayo de iframe no garantiza reproducción por terceros. Requieren conexión.
+- Los tutoriales de video anteriores muestran la carga por series anterior, no la nueva tabla.
+- Sin cuentas, nube ni sincronización. Datos/borradores locales; exportar JSON de registros confirmados.
+- Los borradores no viajan en el JSON ni son registros confirmados. Un aviso EN MEMORIA exige no cerrar sin exportar.
+- Paquetes sin sesiones internas de equipo, credenciales ni registros personales; los datos de prueba se inyectan solo en contextos de navegador de prueba.
