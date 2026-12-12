@@ -11,8 +11,21 @@ ROOT = Path(__file__).resolve().parent
 STAGES = ("U11", "U13", "U15", "U17", "Mayores")
 MODES = ("temporada", "vacaciones")
 EQUIPMENT = ("con_aro", "sin_aro")
-st.set_page_config(page_title="Mi Cancha · Jugadores", page_icon="🏀", layout="wide")
-st.markdown("<style>.block-container{padding-top:1rem;max-width:1280px}[data-testid='stSidebar']{border-right:1px solid #d6e5dc}</style>", unsafe_allow_html=True)
+st.set_page_config(page_title="Mi Cancha · Jugadores", page_icon="🏀", layout="wide", initial_sidebar_state="collapsed")
+st.markdown("""<style>
+[data-testid="stAppViewContainer"]{background:#f6f8fa}
+.block-container{padding-top:3.3rem;padding-bottom:1.3rem;max-width:1440px;padding-left:clamp(12px,3vw,38px);padding-right:clamp(12px,3vw,38px)}
+[data-testid="stHeader"]{background:#f6f8fae8}
+[data-testid="stRadio"]{margin-bottom:0}
+[data-testid="stRadio"]>div[role="radiogroup"]{gap:8px;flex-wrap:wrap}
+[data-testid="stRadio"] label[data-baseweb="radio"]{background:white;border:1px solid #dbe5eb;border-radius:10px;padding:6px 13px;margin:0;min-height:40px}
+[data-testid="stRadio"] label[data-baseweb="radio"]:has(input:checked){background:#e8f4ef;border-color:#87bcae}
+[data-testid="stRadio"] label[data-baseweb="radio"] p{font-size:13px;color:#244652}
+[data-testid="stDownloadButton"] button{border-radius:10px;min-height:44px}
+[data-testid="stMainBlockContainer"]>div{gap:12px}
+[data-testid="stIFrame"]{width:100%;border:0}
+@media(max-width:640px){.block-container{padding:3rem 10px 1rem}[data-testid="stRadio"]>div[role="radiogroup"]{gap:5px}[data-testid="stRadio"] label[data-baseweb="radio"]{padding:5px 7px;min-height:38px}[data-testid="stRadio"] label[data-baseweb="radio"] p{font-size:11px}}
+</style>""", unsafe_allow_html=True)
 
 
 def choice(key, allowed, default):
@@ -51,19 +64,13 @@ def qr_png(url):
     return data.getvalue()
 
 
-with st.sidebar:
-    st.title("🏀 Mi Cancha")
-    st.caption("EXCLUSIVAMENTE JUGADORES")
-    page = st.radio("Abrir", ("Mi entrenamiento", "Recursos", "Compartir / QR"), key="players_page")
-    st.divider()
-    st.caption("Formación U11–U17 y avanzados juveniles / mayores. Sin cuentas ni panel del entrenador.")
-    st.info("El contenido es público. Tus registros de tiro quedan en tu navegador: exportá respaldo JSON. No hay nube ni envío automático al entrenador.")
+page = st.radio("Abrir", ("Mi entrenamiento", "Recursos", "Compartir / QR"), key="players_page", horizontal=True, label_visibility="collapsed")
 
 if page == "Mi entrenamiento":
     text = (ROOT / "assets/jugadores.html").read_text(encoding="utf-8")
     text = text.replace('const INITIAL_ROUTE="";', 'const INITIAL_ROUTE=' + json.dumps(initial_route()) + ';')
     st.iframe(text, height="content", alt="Mi Cancha: formación, alto rendimiento y porcentajes personales")
-    st.caption("Esta versión Streamlit necesita internet. Para uso sin conexión, descargá el HTML desde Recursos. Para instalación web con caché offline, publicá la carpeta docs/ según el README.")
+    st.caption("Guardado local en este navegador · Exportá JSON para respaldar tus tiros · Recursos: app sin conexión, PDF y Excel.")
 elif page == "Recursos":
     st.title("Recursos para jugadores")
     st.download_button("Descargar app completa para usar sin internet (HTML)", (ROOT / "assets/jugadores.html").read_bytes(), file_name="Mi_Cancha_Solo_Jugadores.html", mime="text/html")
@@ -81,7 +88,7 @@ elif page == "Recursos":
 else:
     st.title("Compartir Mi Cancha")
     st.write("Los enlaces comparten un recorrido, nunca los registros personales. Generá QR solo después de publicar y probar la dirección real.")
-    base = st.text_input("URL real de tu app Streamlit", placeholder="Pegá la URL HTTPS publicada")
+    base = st.text_input("URL real de tu app Streamlit", value="https://jugadoresbasqeutlaescuelita.streamlit.app/", placeholder="Pegá la URL HTTPS publicada")
     stage = st.selectbox("Etapa", STAGES)
     available = ("Formación",) if stage in ("U11", "U13") else ("Alto rendimiento",) if stage == "Mayores" else ("Formación", "Alto rendimiento")
     program_label = st.selectbox("Programa", available + ("Ejercicios por técnica", "Videos", "Planilla de cancha"))

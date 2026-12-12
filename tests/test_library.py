@@ -37,5 +37,5 @@ class LibraryTests(unittest.TestCase):
             s=(ROOT/file).read_text()
             for token in ['const BIBLIOTECA=', 'LIB-M01','LIB-R08','VID-10','navExercises','navVideos']:
                 self.assertIn(token,s)
-        self.assertIn('biblioteca-v3',(ROOT/'docs/sw.js').read_text())
+        self.assertIn('visual-v4',(ROOT/'docs/sw.js').read_text())
 if __name__=='__main__':unittest.main()

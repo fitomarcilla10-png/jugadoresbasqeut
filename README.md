@@ -29,9 +29,9 @@ U11/U13 usan Formación. La app no los deriva al trabajo avanzado ni al registro
 
 Si reutilizás un repositorio anterior, **borrá sus archivos del entrenador**. Subir nuevos archivos no elimina los viejos. Para separación real se recomienda repositorio nuevo; si los archivos viejos ya estuvieron públicos, borrarlos del último commit no los retira del historial ni de copias ajenas.
 
-El menú de esta versión tiene únicamente **Mi entrenamiento**, **Recursos** y **Compartir / QR**. En Mi entrenamiento se elige etapa, momento y material; luego Formación, Ejercicios por técnica, Videos, Alto rendimiento, Planilla de cancha o Mis porcentajes.
+El menú horizontal superior de esta versión tiene únicamente **Mi entrenamiento**, **Recursos** y **Compartir / QR**. No hay barra lateral ocupando espacio de entrenamiento. En Mi entrenamiento se elige etapa, momento y material; luego Formación, Ejercicios por técnica, Videos, Alto rendimiento, Planilla de cancha o Mis porcentajes.
 
-Streamlit requiere conexión. La app no está publicada en tu cuenta desde esta sesión; la vista previa de Arena es temporal.
+Streamlit requiere conexión. El usuario compartió su publicación existente: https://jugadoresbasqeutlaescuelita.streamlit.app/ . Se revisó esa versión, pero **no se modificó la publicación desde esta sesión**. Para aplicar la mejora visual, reemplazar los archivos del mismo repositorio siguiendo `ACTUALIZAR_DISENO_STREAMLIT.md`. La vista previa de Arena sigue siendo temporal.
 
 ## 2. Usar el HTML sin conexión
 
@@ -85,7 +85,7 @@ La comparación agrupa mismo perfil, ámbito, protocolo, estado, presión, tipo,
 
 **Web instalable:** usar **Copiar enlace del recorrido** dentro de la web publicada. Sus enlaces usan un fragmento `#` con la selección; no contienen porcentajes personales. Para un QR de la web, codificar ese enlace y probarlo. El generador de la sección Streamlit produce enlaces para Streamlit, no para la web estática.
 
-No se emitieron QR definitivos porque todavía no hay URL final de tu cuenta.
+La dirección pública compartida por el usuario está precargada en Compartir / QR. El generador permite crear un QR de cada recorrido; comprobar el enlace en otro teléfono antes de imprimir. No se modificaron cuentas ni publicaciones desde esta sesión.
 
 ## 7. Archivos
 
@@ -180,7 +180,7 @@ El reproductor se carga únicamente al pulsar Cargar reproductor; al abrir otro,
 
 Si una ficha de tiro tras bote no tiene video específico catalogado, Videos relacionados muestra bases generales de tiro con una advertencia expresa: no son una demostración exacta de esa variante. Las consignas defensivas y adaptaciones de la app prevalecen sobre reglas tácticas distintas que aparezcan en referencias externas.
 
-Datos editables: `assets/biblioteca_tecnica.json`; versión compilada autónoma `assets/biblioteca_tecnica.html`. Cambiar solo el JSON no reconstruye por sí mismo la app HTML ni la PWA: estas distribuciones traen el catálogo embebido. Para este paquete ya están actualizadas. Sin alterar el registro `cancha-shooting-v1` ni agregar archivos del entrenador. Nuevo caché PWA `mi-cancha-jugadores-biblioteca-v3`.
+Datos editables: `assets/biblioteca_tecnica.json`; versión compilada autónoma `assets/biblioteca_tecnica.html`. Cambiar solo el JSON no reconstruye por sí mismo la app HTML ni la PWA: estas distribuciones traen el catálogo embebido. Para este paquete ya están actualizadas. Sin alterar el registro `cancha-shooting-v1` ni agregar archivos del entrenador. Nuevo caché PWA `mi-cancha-jugadores-visual-v4`.
 
 ### Referencias audiovisuales consultadas
 
@@ -198,3 +198,13 @@ Datos editables: `assets/biblioteca_tecnica.json`; versión compilada autónoma 
 | Cuatro esquinas, pase, rebote y finalización | jgbasket | 00:20 | https://www.youtube.com/watch?v=w5pi0yPbemo |
 
 Las referencias no suponen vínculo, licencia de redistribución ni aval de sus autores a esta app. No copiar automáticamente su carga, materiales o técnicas sin adecuación.
+
+## 11. Apariencia optimizada para Streamlit
+
+Nueva interfaz visual con un encabezado de identidad, colores azul petróleo/verde, tarjetas de navegación con íconos, controles compactos y ancho de hasta 1400 px para la app embebida. Menú nativo de Streamlit horizontal, sin barra lateral. En móvil, los seis accesos forman dos filas de tres; etapa, momento y material permanecen visibles juntos, sin desborde horizontal.
+
+Las cabeceras repetidas de los módulos interiores ya no se muestran en la app integrada. Los consejos extensos se conservan en desplegables: no se eliminan rutinas, criterios de carga ni advertencias de privacidad. El aviso esencial de dolor/mareo/fatiga y la regla U11 sin extras quedan visibles bajo los selectores. La selección técnica se abre al guardar o al necesitar mostrar un aviso, y las pestañas internas de la biblioteca sincronizan el acceso activo de la navegación exterior sin recargarla.
+
+No cambian las claves `cancha-shooting-v1`, `mi-cancha-jugadores-ui-v1` y `mi-cancha-tecnica-seleccion-v1`. Tampoco cambian validación, porcentaje ponderado, exportación JSON/CSV, perfiles ni los recorridos de cancha. Cualquier formulario no guardado puede perderse al cambiar de programa o material, como antes.
+
+Vista publicada revisada con navegador real; versión nueva probada en Streamlit local (1440 px y móvil 390 px). La publicación del usuario se mantiene intacta hasta que este reemplace los archivos. Instrucciones paso a paso en `ACTUALIZAR_DISENO_STREAMLIT.md`.
